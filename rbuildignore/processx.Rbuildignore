@@ -35,5 +35,13 @@
 ^[\.]?air\.toml$
 ^\.vscode$
 ^[.]dev$
+^[.]cache$
 ^[.]covrignore$
 ^docs$
+^rproj\.toml$
+^rproj\.lock$
+^\.rvenv$
+^\.rvenvlib$
+^\.Renviron$
+^AGENTS\.md$
+^\.claude$
